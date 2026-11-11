@@ -1,10 +1,10 @@
 [{
-    "number": "1,558",
+    "number": "1,614",
     "description": "DFT Calculated Ligands"
   },
 
   {
-    "number": "300,000+",
+    "number": "330,000+",
     "description": "ML calculated Ligands"
   },
 
@@ -12,19 +12,19 @@
     "number": "576",
     "description": "unique substituents"
   },
-  
+
   {
     "number": "190",
     "description": "DFT-level descriptors"
   },
 
   {
-    "number": "21,437",
+    "number": "33,489",
     "description": "unique conformers"
   },
 
   {
-    "number": "13.8",
+    "number": "20.8",
     "description": "average conformers per ligand"
   }
 ]
